@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  /* Use the same subtle gradient as page containers so dropdowns that escape
+     their card (overflow-visible) don't reveal the page/body background
+     underneath (which can be dark in prefers-color-scheme: dark). */
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 50%, #eef2ff 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hides scrollbar visually while keeping scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE / Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;             /* Chrome / Safari / Opera */
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  53%,
+  80%,
+  100% {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+    transform: translate3d(0, 0, 0);
+  }
+  40%,
+  43% {
+    animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+    transform: translate3d(0, -8px, 0);
+  }
+  70% {
+    animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+    transform: translate3d(0, -4px, 0);
+  }
+  90% {
+    transform: translate3d(0, -1px, 0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.4s ease-out;
+}
+
+.animate-slideDown {
+  animation: slideDown 0.2s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.6s ease-out;
+}
+
+.animate-bounce-gentle {
+  animation: bounce 2s infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Admin page: logo background applied via CSS class */
+.admin-background {
+  background-image: url("/logo.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  /* subtle overlay to keep text readable */
+  position: relative;
+  width: 100%;
+}
+
+/* Optional overlay helper used inside admin pages to improve contrast */
+.admin-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(
+    255,
+    255,
+    255,
+    0.85
+  ); /* light overlay to keep content readable */
+  pointer-events: none;
+}
+
+.admin-background > .admin-content {
+  position: relative; /* bring content above the overlay */
+  z-index: 10;
+}
+
+.admin-background::before {
+  z-index: 5;
+}
+
+/* Site-wide background (applies the logo to all pages when used on the root layout) */
+.site-background {
+  background-image: url("/logo.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.site-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* Keep the same light overlay used for admin to preserve readability */
+  background: rgba(255, 255, 255, 0.85);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.site-background > .site-content {
+  position: relative;
+  z-index: 10;
+}
+
+/* Per-page blurred logo background helper */
+.page-logo-bg {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.page-logo-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/logo.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  filter: blur(6px);
+  transform: scale(1.04);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.page-logo-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.55);
+  z-index: 6;
+  pointer-events: none;
+}
+
+.page-logo-bg > .page-content {
+  position: relative;
+  z-index: 10;
+}
+
+/* Duty JNCO Desk background styling */
+.duty-desk-background {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #fcd34d 100%);
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.duty-desk-background > .duty-desk-content {
+  position: relative;
+  z-index: 10;
+}
+
+/* Crew Chief Control background styling */
+.crew-chief-background {
+  background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 50%, #a5b4fc 100%);
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.crew-chief-background > .crew-chief-content {
+  position: relative;
+  z-index: 10;
+}
+
+/* Production Control background styling */
+.production-control-background {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 50%, #6ee7b7 100%);
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.production-control-background > .production-control-content {
+  position: relative;
+  z-index: 10;
+}

@@ -1,0 +1,149 @@
+{
+  "AERO ENGINE": [
+    {
+      "svcNo": "37886",
+      "rank": "F/SGT",
+      "name": "BASNAYAKE DMSM",
+      "field": "AERO ENGINE",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "44274",
+      "rank": "SGT",
+      "name": "JAYAWARDHANA IPGPN",
+      "field": "AERO ENGINE",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "46417",
+      "rank": "CPL",
+      "name": "SIRIWARDHANA",
+      "field": "AERO ENGINE",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "AW/5112",
+      "rank": "LAC",
+      "name": "BANDULA RDSN",
+      "field": "AERO ENGINE",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "52408",
+      "rank": "LAC",
+      "name": "ATHAUDA AHSH",
+      "field": "AERO ENGINE",
+      "comLevel": "N/A"
+    }
+  ],
+  "AIRFRAME": [
+    {
+      "svcNo": "38316",
+      "rank": "F/SGT",
+      "name": "DISSANAYAKE MMGAM",
+      "field": "AIRFRAME",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "45846",
+      "rank": "CPL",
+      "name": "METHTHASINGHA MASC",
+      "field": "AIRFRAME",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "51680",
+      "rank": "LAC",
+      "name": "LAKSHAN SDT",
+      "field": "AIRFRAME",
+      "comLevel": "01ST LINE"
+    },
+    {
+      "svcNo": "52035",
+      "rank": "LAC",
+      "name": "MADUHANSA DGBS",
+      "field": "AIRFRAME",
+      "comLevel": "N/A"
+    }
+  ],
+  "AERO E&I": [
+    {
+      "svcNo": "42742",
+      "rank": "SGT",
+      "name": "WIJESOORIYA HAST",
+      "field": "AERO E&I",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "44581",
+      "rank": "SGT",
+      "name": "JAYASUNDARA  KGA",
+      "field": "AERO E&I",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "50300",
+      "rank": "CPL",
+      "name": "WICKRAMASINGHE",
+      "field": "AERO E&I",
+      "comLevel": "COM LEVEL"
+    },
+    {
+      "svcNo": "AW/5120",
+      "rank": "LAC",
+      "name": "AMARASINGHE PNS",
+      "field": "AERO E&I",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "52338",
+      "rank": "LAC",
+      "name": "NANAYAKKARA WA",
+      "field": "AERO E&I",
+      "comLevel": "N/A"
+    }
+  ],
+  "SAFETY EQUIPMENT": [
+    {
+      "svcNo": "47116",
+      "rank": "CPL",
+      "name": "BANDARA HNR",
+      "field": "SAFETY EQUIPMENT",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "AW/4608",
+      "rank": "CPL",
+      "name": "KERAGALA KADI",
+      "field": "SAFETY EQUIPMENT",
+      "comLevel": "02ND LINE"
+    },
+    {
+      "svcNo": "52409",
+      "rank": "LAC",
+      "name": "ABEKOON AMPK",
+      "field": "SAFETY EQUIPMENT",
+      "comLevel": "N/A"
+    }
+  ],
+  "OFFICERS": [
+    {
+      "svcNo": "04052",
+      "rank": "FG OFF",
+      "name": "MRB KUMARASIRI",
+      "field": "OFFICERS"
+    },
+    {
+      "svcNo": "12731",
+      "rank": "PLT OFF",
+      "name": "HGD CHATHUMAL",
+      "field": "OFFICERS"
+    },
+    {
+      "svcNo": "12559",
+      "rank": "OFF CDT",
+      "name": "EKANAYAKE EMDJ",
+      "field": "OFFICERS"
+    }
+  ]
+}

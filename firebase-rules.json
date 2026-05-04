@@ -1,0 +1,40 @@
+{
+  "rules": {
+    "page_sessions": {
+      ".read": true,
+      "$page": {
+        ".read": true,
+        ".write": "!newData.exists() || root.child('page_sessions').child($page).val() === null || root.child('page_sessions').child($page).child('svcNo').val() === newData.child('svcNo').val()",
+        ".validate": "newData.hasChildren(['name', 'svcNo', 'page', 'timestamp']) || !newData.exists()",
+        "name": { ".validate": "newData.isString()" },
+        "svcNo": { ".validate": "newData.isString()" },
+        "page": { ".validate": "newData.val() === $page" },
+        "timestamp": { ".validate": "newData.isNumber()" }
+      }
+    },
+    "personnel": {
+      ".read": true,
+      ".write": true
+    },
+    "checkin_records": {
+      ".read": true,
+      ".write": true
+    },
+    "tool_records": {
+      ".read": true,
+      ".write": true
+    },
+    "visitor_records": {
+      ".read": true,
+      ".write": true
+    },
+    "duty_roster": {
+      ".read": true,
+      ".write": true
+    },
+    "$other": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}

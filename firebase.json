@@ -1,0 +1,31 @@
+{
+  "database": {
+    "rules": "firebase-rules.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "hosting": {
+    "public": "out",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+
+    "rewrites": [
+      { "source": "/admin/tools", "destination": "/admin/tools.html" },
+      { "source": "/admin/users", "destination": "/admin/users.html" },
+      { "source": "/admin", "destination": "/admin.html" },
+      { "source": "/checkin", "destination": "/checkin.html" },
+      { "source": "/toolstore", "destination": "/toolstore.html" },
+      { "source": "/toolstore/add-location", "destination": "/toolstore/add-location.html" },
+      { "source": "/duty-desk", "destination": "/duty-desk.html" },
+      { "source": "/crew-chief", "destination": "/crew-chief.html" },
+      { "source": "/production-control", "destination": "/production-control.html" },
+      { "source": "/training", "destination": "/training.html" },
+      { "source": "/duty-engineer", "destination": "/duty-engineer.html" },
+      { "source": "/command-dashboard", "destination": "/command-dashboard.html" },
+      { "source": "/clear-sessions", "destination": "/clear-sessions.html" },
+      { "source": "/test", "destination": "/test.html" },
+      { "source": "/update-photos", "destination": "/update-photos.html" },
+      { "source": "/", "destination": "/index.html" }
+    ]
+  }
+}
